@@ -1,0 +1,458 @@
+# stojkovskistefan <stefanstojkovski@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Vanilla System Operator\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-05-18 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
+
+msgid "vso.description"
+msgstr ""
+
+msgid "vso.errors.unknownCommand"
+msgstr ""
+
+msgid "vso.errors.invalidInput"
+msgstr ""
+
+msgid "vso.errors.invalidChoice"
+msgstr ""
+
+msgid "vso.info.aborting"
+msgstr ""
+
+msgid "vso.msg.help"
+msgstr ""
+
+msgid "vso.msg.version"
+msgstr ""
+
+msgid "vso.msg.usage"
+msgstr ""
+
+msgid "vso.msg.aliases"
+msgstr ""
+
+msgid "vso.msg.examples"
+msgstr ""
+
+msgid "vso.msg.availableCommands"
+msgstr ""
+
+msgid "vso.msg.additionalCommands"
+msgstr ""
+
+msgid "vso.msg.flags"
+msgstr ""
+
+msgid "vso.msg.globalFlags"
+msgstr ""
+
+msgid "vso.msg.additionalHelpTopics"
+msgstr ""
+
+msgid "vso.msg.moreInfo"
+msgstr ""
+
+msgid "vso.terminal.yes"
+msgstr ""
+
+msgid "vso.terminal.no"
+msgstr ""
+
+msgid "vso.cmd.config"
+msgstr ""
+
+msgid "vso.cmd.config.get"
+msgstr ""
+
+msgid "vso.cmd.config.get.error.noKey"
+msgstr ""
+
+msgid "vso.cmd.config.get.error.noValue"
+msgstr ""
+
+msgid "vso.cmd.config.get.options.key"
+msgstr ""
+
+msgid "vso.cmd.config.set"
+msgstr ""
+
+msgid "vso.cmd.config.set.error.noKey"
+msgstr ""
+
+msgid "vso.cmd.config.set.error.noValue"
+msgstr ""
+
+msgid "vso.cmd.config.set.error.failed"
+msgstr ""
+
+msgid "vso.cmd.config.set.options.key"
+msgstr ""
+
+msgid "vso.cmd.config.set.options.value"
+msgstr ""
+
+msgid "vso.cmd.config.set.success"
+msgstr ""
+
+msgid "vso.cmd.config.show"
+msgstr ""
+
+msgid "vso.cmd.native"
+msgstr ""
+
+msgid "vso.cmd.native.error.notInitialized"
+msgstr ""
+
+msgid "vso.cmd.native.error.alreadyInitialized"
+msgstr ""
+
+msgid "vso.cmd.native.error.noAppNameOrBin"
+msgstr ""
+
+msgid "vso.cmd.native.error.sameAppOrBin"
+msgstr ""
+
+msgid "vso.cmd.native.error.exportingApp"
+msgstr ""
+
+msgid "vso.cmd.native.error.exportingBin"
+msgstr ""
+
+msgid "vso.cmd.native.error.unexportingApp"
+msgstr ""
+
+msgid "vso.cmd.native.error.unexportingBin"
+msgstr ""
+
+msgid "vso.cmd.native.error.unknownCommand"
+msgstr ""
+
+msgid "vso.cmd.native.error.shellReset"
+msgstr ""
+
+msgid "vso.cmd.native.info.deleting"
+msgstr ""
+
+msgid "vso.cmd.native.info.initializing"
+msgstr ""
+
+msgid "vso.cmd.native.info.initialized"
+msgstr ""
+
+msgid "vso.cmd.native.info.exported"
+msgstr ""
+
+msgid "vso.cmd.native.info.unexported"
+msgstr ""
+
+msgid "vso.cmd.native.info.exportedApps"
+msgstr ""
+
+msgid "vso.cmd.native.info.unexportedApps"
+msgstr ""
+
+msgid "vso.cmd.native.info.shellInit"
+msgstr ""
+
+msgid "vso.cmd.native.info.fallbackShell"
+msgstr ""
+
+msgid "vso.cmd.native.export"
+msgstr ""
+
+msgid "vso.cmd.native.export.options.app"
+msgstr ""
+
+msgid "vso.cmd.native.export.options.bin"
+msgstr ""
+
+msgid "vso.cmd.native.export.options.binOutput"
+msgstr ""
+
+msgid "vso.cmd.native.unexport"
+msgstr ""
+
+msgid "vso.cmd.native.unexport.options.app"
+msgstr ""
+
+msgid "vso.cmd.native.unexport.options.bin"
+msgstr ""
+
+msgid "vso.cmd.native.unexport.options.binOutput"
+msgstr ""
+
+msgid "vso.cmd.native.init"
+msgstr ""
+
+msgid "vso.cmd.native.init.options.force"
+msgstr ""
+
+msgid "vso.cmd.native.install"
+msgstr ""
+
+msgid "vso.cmd.native.remove"
+msgstr ""
+
+msgid "vso.cmd.native.run"
+msgstr ""
+
+msgid "vso.cmd.native.run.options.noReset"
+msgstr ""
+
+msgid "vso.cmd.native.search"
+msgstr ""
+
+msgid "vso.cmd.native.shell"
+msgstr ""
+
+msgid "vso.cmd.native.sideload"
+msgstr ""
+
+msgid "vso.cmd.native.update"
+msgstr ""
+
+msgid "vso.cmd.native.upgrade"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.check"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.check.asExitCode"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.check.error.asExitCodeAndJson"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.check.info.checking"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.check.json"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.upgrade"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.error.updating"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.error.onHasUpdate"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.schedule.daily"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.schedule.weekly"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.schedule.monthly"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.info.updating"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.info.willUpdateLater"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.info.willNeverUpdate"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.info.noUpdates"
+msgstr ""
+
+msgid "vso.cmd.sysUpgrade.now"
+msgstr ""
+
+msgid "vso.cmd.tasks"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.error.emptyCommand"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.error.emptyDescription"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.error.emptyName"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.error.noCommand"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.error.noDescription"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.error.noName"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.info.askCommand"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.info.askDescription"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.info.askName"
+msgstr ""
+
+msgid "vso.cmd.tasks.stacks.new.info.taskCreated"
+msgstr ""
+
+msgid "vso.cmd.tasks.list"
+msgstr ""
+
+msgid "vso.cmd.tasks.list.noTasks"
+msgstr ""
+
+msgid "vso.cmd.tasks.list.info.foundTasks"
+msgstr ""
+
+msgid "vso.cmd.tasks.labels.name"
+msgstr ""
+
+msgid "vso.cmd.tasks.labels.relations"
+msgstr ""
+
+msgid "vso.cmd.tasks.labels.dependencies"
+msgstr ""
+
+msgid "vso.cmd.tasks.labels.description"
+msgstr ""
+
+msgid "vso.cmd.tasks.labels.lastExecution"
+msgstr ""
+
+msgid "vso.cmd.tasks.list.options.json"
+msgstr ""
+
+msgid "vso.cmd.tasks.new"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.assumeYes"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.at"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.command"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.description"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.every"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.name"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.needConfirm"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onBattery"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onCharge"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onConditionCommand"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onCpuTemp"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onCpuUsage"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onDeviceConnect"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onDeviceDisconnect"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onDisconnect"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onFullBattery"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onHighCpuUsage"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onHighInternetUsage"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onHighMemoryUsage"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onInternetUsage"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onLowBattery"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onMemoryUsage"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onNetwork"
+msgstr ""
+
+msgid "vso.cmd.tasks.new.options.onProcess"
+msgstr ""
+
+msgid "vso.cmd.tasks.rm"
+msgstr ""
+
+msgid "vso.cmd.tasks.rm.error.cannotDelete"
+msgstr ""
+
+msgid "vso.cmd.tasks.rm.error.noName"
+msgstr ""
+
+msgid "vso.cmd.tasks.rm.error.notFound"
+msgstr ""
+
+msgid "vso.cmd.tasks.rm.info.askConfirmation"
+msgstr ""
+
+msgid "vso.cmd.tasks.rm.info.taskDeleted"
+msgstr ""
+
+msgid "vso.cmd.tasks.rm.options.force"
+msgstr ""
+
+msgid "vso.cmd.tasks.rm.options.name"
+msgstr ""
+
+msgid "vso.cmd.tasks.rotate"
+msgstr ""
+
+msgid "vso.cmd.tasks.rotate.options.privateEvent"
+msgstr ""
+
+msgid "vso.cmd.tasks.rotate.options.silent"
+msgstr ""
+
+msgid "vso.cmd.waydroid"
+msgstr ""
+
+msgid "vso.arg.package"
+msgstr ""
+
+msgid "vso.arg.command"
+msgstr ""
+
+msgid "vso.arg.key"
+msgstr ""
+
+msgid "vso.arg.value"
+msgstr ""
