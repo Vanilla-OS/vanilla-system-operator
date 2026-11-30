@@ -1,458 +1,609 @@
 # stojkovskistefan <stefanstojkovski@gmail.com>, 2026.
+# Prefill add-on <noreply-addon-prefill@weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Vanilla System Operator\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-18 12:00+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-29 00:02+0000\n"
+"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
+"Language-Team: Macedonian <https://hosted.weblate.org/projects/vanilla-os/"
+"vanilla-system-operator/mk/>\n"
 "Language: mk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
+#, fuzzy
 msgid "vso.description"
-msgstr ""
+msgstr "vso.description"
 
+#, fuzzy
 msgid "vso.errors.unknownCommand"
-msgstr ""
+msgstr "vso.errors.unknownCommand"
 
+#, fuzzy
 msgid "vso.errors.invalidInput"
-msgstr ""
+msgstr "vso.errors.invalidInput"
 
+#, fuzzy
 msgid "vso.errors.invalidChoice"
-msgstr ""
+msgstr "vso.errors.invalidChoice"
 
+#, fuzzy
 msgid "vso.info.aborting"
-msgstr ""
+msgstr "vso.info.aborting"
 
+#, fuzzy
 msgid "vso.msg.help"
-msgstr ""
+msgstr "vso.msg.help"
 
+#, fuzzy
 msgid "vso.msg.version"
-msgstr ""
+msgstr "vso.msg.version"
 
+#, fuzzy
 msgid "vso.msg.usage"
-msgstr ""
+msgstr "vso.msg.usage"
 
+#, fuzzy
 msgid "vso.msg.aliases"
-msgstr ""
+msgstr "vso.msg.aliases"
 
+#, fuzzy
 msgid "vso.msg.examples"
-msgstr ""
+msgstr "vso.msg.examples"
 
+#, fuzzy
 msgid "vso.msg.availableCommands"
-msgstr ""
+msgstr "vso.msg.availableCommands"
 
+#, fuzzy
 msgid "vso.msg.additionalCommands"
-msgstr ""
+msgstr "vso.msg.additionalCommands"
 
+#, fuzzy
 msgid "vso.msg.flags"
-msgstr ""
+msgstr "vso.msg.flags"
 
+#, fuzzy
 msgid "vso.msg.globalFlags"
-msgstr ""
+msgstr "vso.msg.globalFlags"
 
+#, fuzzy
 msgid "vso.msg.additionalHelpTopics"
-msgstr ""
+msgstr "vso.msg.additionalHelpTopics"
 
+#, fuzzy
 msgid "vso.msg.moreInfo"
-msgstr ""
+msgstr "vso.msg.moreInfo"
 
+#, fuzzy
 msgid "vso.terminal.yes"
-msgstr ""
+msgstr "vso.terminal.yes"
 
+#, fuzzy
 msgid "vso.terminal.no"
-msgstr ""
+msgstr "vso.terminal.no"
 
+#, fuzzy
 msgid "vso.cmd.config"
-msgstr ""
+msgstr "vso.cmd.config"
 
+#, fuzzy
 msgid "vso.cmd.config.get"
-msgstr ""
+msgstr "vso.cmd.config.get"
 
+#, fuzzy
 msgid "vso.cmd.config.get.error.noKey"
-msgstr ""
+msgstr "vso.cmd.config.get.error.noKey"
 
+#, fuzzy
 msgid "vso.cmd.config.get.error.noValue"
-msgstr ""
+msgstr "vso.cmd.config.get.error.noValue"
 
+#, fuzzy
 msgid "vso.cmd.config.get.options.key"
-msgstr ""
+msgstr "vso.cmd.config.get.options.key"
 
+#, fuzzy
 msgid "vso.cmd.config.set"
-msgstr ""
+msgstr "vso.cmd.config.set"
 
+#, fuzzy
 msgid "vso.cmd.config.set.error.noKey"
-msgstr ""
+msgstr "vso.cmd.config.set.error.noKey"
 
+#, fuzzy
 msgid "vso.cmd.config.set.error.noValue"
-msgstr ""
+msgstr "vso.cmd.config.set.error.noValue"
 
+#, fuzzy
 msgid "vso.cmd.config.set.error.failed"
-msgstr ""
+msgstr "vso.cmd.config.set.error.failed"
 
+#, fuzzy
 msgid "vso.cmd.config.set.options.key"
-msgstr ""
+msgstr "vso.cmd.config.set.options.key"
 
+#, fuzzy
 msgid "vso.cmd.config.set.options.value"
-msgstr ""
+msgstr "vso.cmd.config.set.options.value"
 
+#, fuzzy
 msgid "vso.cmd.config.set.success"
-msgstr ""
+msgstr "vso.cmd.config.set.success"
 
+#, fuzzy
 msgid "vso.cmd.config.show"
-msgstr ""
+msgstr "vso.cmd.config.show"
 
+#, fuzzy
 msgid "vso.cmd.native"
-msgstr ""
+msgstr "vso.cmd.native"
 
+#, fuzzy
 msgid "vso.cmd.native.error.notInitialized"
-msgstr ""
+msgstr "vso.cmd.native.error.notInitialized"
 
+#, fuzzy
 msgid "vso.cmd.native.error.alreadyInitialized"
-msgstr ""
+msgstr "vso.cmd.native.error.alreadyInitialized"
 
+#, fuzzy
 msgid "vso.cmd.native.error.noAppNameOrBin"
-msgstr ""
+msgstr "vso.cmd.native.error.noAppNameOrBin"
 
+#, fuzzy
 msgid "vso.cmd.native.error.sameAppOrBin"
-msgstr ""
+msgstr "vso.cmd.native.error.sameAppOrBin"
 
+#, fuzzy
 msgid "vso.cmd.native.error.exportingApp"
-msgstr ""
+msgstr "vso.cmd.native.error.exportingApp"
 
+#, fuzzy
 msgid "vso.cmd.native.error.exportingBin"
-msgstr ""
+msgstr "vso.cmd.native.error.exportingBin"
 
+#, fuzzy
 msgid "vso.cmd.native.error.unexportingApp"
-msgstr ""
+msgstr "vso.cmd.native.error.unexportingApp"
 
+#, fuzzy
 msgid "vso.cmd.native.error.unexportingBin"
-msgstr ""
+msgstr "vso.cmd.native.error.unexportingBin"
 
+#, fuzzy
 msgid "vso.cmd.native.error.unknownCommand"
-msgstr ""
+msgstr "vso.cmd.native.error.unknownCommand"
 
+#, fuzzy
 msgid "vso.cmd.native.error.shellReset"
-msgstr ""
+msgstr "vso.cmd.native.error.shellReset"
 
+#, fuzzy
 msgid "vso.cmd.native.info.deleting"
-msgstr ""
+msgstr "vso.cmd.native.info.deleting"
 
+#, fuzzy
 msgid "vso.cmd.native.info.initializing"
-msgstr ""
+msgstr "vso.cmd.native.info.initializing"
 
+#, fuzzy
 msgid "vso.cmd.native.info.initialized"
-msgstr ""
+msgstr "vso.cmd.native.info.initialized"
 
+#, fuzzy
 msgid "vso.cmd.native.info.exported"
-msgstr ""
+msgstr "vso.cmd.native.info.exported"
 
+#, fuzzy
 msgid "vso.cmd.native.info.unexported"
-msgstr ""
+msgstr "vso.cmd.native.info.unexported"
 
+#, fuzzy
 msgid "vso.cmd.native.info.exportedApps"
-msgstr ""
+msgstr "vso.cmd.native.info.exportedApps"
 
+#, fuzzy
 msgid "vso.cmd.native.info.unexportedApps"
-msgstr ""
+msgstr "vso.cmd.native.info.unexportedApps"
 
+#, fuzzy
 msgid "vso.cmd.native.info.shellInit"
-msgstr ""
+msgstr "vso.cmd.native.info.shellInit"
 
+#, fuzzy
 msgid "vso.cmd.native.info.fallbackShell"
-msgstr ""
+msgstr "vso.cmd.native.info.fallbackShell"
 
+#, fuzzy
 msgid "vso.cmd.native.export"
-msgstr ""
+msgstr "vso.cmd.native.export"
 
+#, fuzzy
 msgid "vso.cmd.native.export.options.app"
-msgstr ""
+msgstr "vso.cmd.native.export.options.app"
 
+#, fuzzy
 msgid "vso.cmd.native.export.options.bin"
-msgstr ""
+msgstr "vso.cmd.native.export.options.bin"
 
+#, fuzzy
 msgid "vso.cmd.native.export.options.binOutput"
-msgstr ""
+msgstr "vso.cmd.native.export.options.binOutput"
 
+#, fuzzy
 msgid "vso.cmd.native.unexport"
-msgstr ""
+msgstr "vso.cmd.native.unexport"
 
+#, fuzzy
 msgid "vso.cmd.native.unexport.options.app"
-msgstr ""
+msgstr "vso.cmd.native.unexport.options.app"
 
+#, fuzzy
 msgid "vso.cmd.native.unexport.options.bin"
-msgstr ""
+msgstr "vso.cmd.native.unexport.options.bin"
 
+#, fuzzy
 msgid "vso.cmd.native.unexport.options.binOutput"
-msgstr ""
+msgstr "vso.cmd.native.unexport.options.binOutput"
 
+#, fuzzy
 msgid "vso.cmd.native.init"
-msgstr ""
+msgstr "vso.cmd.native.init"
 
+#, fuzzy
 msgid "vso.cmd.native.init.options.force"
-msgstr ""
+msgstr "vso.cmd.native.init.options.force"
 
+#, fuzzy
 msgid "vso.cmd.native.install"
-msgstr ""
+msgstr "vso.cmd.native.install"
 
+#, fuzzy
 msgid "vso.cmd.native.remove"
-msgstr ""
+msgstr "vso.cmd.native.remove"
 
+#, fuzzy
 msgid "vso.cmd.native.run"
-msgstr ""
+msgstr "vso.cmd.native.run"
 
+#, fuzzy
 msgid "vso.cmd.native.run.options.noReset"
-msgstr ""
+msgstr "vso.cmd.native.run.options.noReset"
 
+#, fuzzy
 msgid "vso.cmd.native.search"
-msgstr ""
+msgstr "vso.cmd.native.search"
 
+#, fuzzy
 msgid "vso.cmd.native.shell"
-msgstr ""
+msgstr "vso.cmd.native.shell"
 
+#, fuzzy
 msgid "vso.cmd.native.sideload"
-msgstr ""
+msgstr "vso.cmd.native.sideload"
 
+#, fuzzy
 msgid "vso.cmd.native.update"
-msgstr ""
+msgstr "vso.cmd.native.update"
 
+#, fuzzy
 msgid "vso.cmd.native.upgrade"
-msgstr ""
+msgstr "vso.cmd.native.upgrade"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.check"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.check"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.check.asExitCode"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.check.asExitCode"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.check.error.asExitCodeAndJson"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.check.error.asExitCodeAndJson"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.check.info.checking"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.check.info.checking"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.check.json"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.check.json"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.upgrade"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.upgrade"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.error.updating"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.error.updating"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.error.onHasUpdate"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.error.onHasUpdate"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.schedule.daily"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.schedule.daily"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.schedule.weekly"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.schedule.weekly"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.schedule.monthly"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.schedule.monthly"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.info.updating"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.info.updating"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.info.willUpdateLater"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.info.willUpdateLater"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.info.willNeverUpdate"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.info.willNeverUpdate"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.info.noUpdates"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.info.noUpdates"
 
+#, fuzzy
 msgid "vso.cmd.sysUpgrade.now"
-msgstr ""
+msgstr "vso.cmd.sysUpgrade.now"
 
+#, fuzzy
 msgid "vso.cmd.tasks"
-msgstr ""
+msgstr "vso.cmd.tasks"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.error.emptyCommand"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.error.emptyCommand"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.error.emptyDescription"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.error.emptyDescription"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.error.emptyName"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.error.emptyName"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.error.noCommand"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.error.noCommand"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.error.noDescription"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.error.noDescription"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.error.noName"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.error.noName"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.info.askCommand"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.info.askCommand"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.info.askDescription"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.info.askDescription"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.info.askName"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.info.askName"
 
+#, fuzzy
 msgid "vso.cmd.tasks.stacks.new.info.taskCreated"
-msgstr ""
+msgstr "vso.cmd.tasks.stacks.new.info.taskCreated"
 
+#, fuzzy
 msgid "vso.cmd.tasks.list"
-msgstr ""
+msgstr "vso.cmd.tasks.list"
 
+#, fuzzy
 msgid "vso.cmd.tasks.list.noTasks"
-msgstr ""
+msgstr "vso.cmd.tasks.list.noTasks"
 
+#, fuzzy
 msgid "vso.cmd.tasks.list.info.foundTasks"
-msgstr ""
+msgstr "vso.cmd.tasks.list.info.foundTasks"
 
+#, fuzzy
 msgid "vso.cmd.tasks.labels.name"
-msgstr ""
+msgstr "vso.cmd.tasks.labels.name"
 
+#, fuzzy
 msgid "vso.cmd.tasks.labels.relations"
-msgstr ""
+msgstr "vso.cmd.tasks.labels.relations"
 
+#, fuzzy
 msgid "vso.cmd.tasks.labels.dependencies"
-msgstr ""
+msgstr "vso.cmd.tasks.labels.dependencies"
 
+#, fuzzy
 msgid "vso.cmd.tasks.labels.description"
-msgstr ""
+msgstr "vso.cmd.tasks.labels.description"
 
+#, fuzzy
 msgid "vso.cmd.tasks.labels.lastExecution"
-msgstr ""
+msgstr "vso.cmd.tasks.labels.lastExecution"
 
+#, fuzzy
 msgid "vso.cmd.tasks.list.options.json"
-msgstr ""
+msgstr "vso.cmd.tasks.list.options.json"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new"
-msgstr ""
+msgstr "vso.cmd.tasks.new"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.assumeYes"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.assumeYes"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.at"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.at"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.command"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.command"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.description"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.description"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.every"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.every"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.name"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.name"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.needConfirm"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.needConfirm"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onBattery"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onBattery"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onCharge"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onCharge"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onConditionCommand"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onConditionCommand"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onCpuTemp"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onCpuTemp"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onCpuUsage"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onCpuUsage"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onDeviceConnect"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onDeviceConnect"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onDeviceDisconnect"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onDeviceDisconnect"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onDisconnect"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onDisconnect"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onFullBattery"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onFullBattery"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onHighCpuUsage"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onHighCpuUsage"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onHighInternetUsage"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onHighInternetUsage"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onHighMemoryUsage"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onHighMemoryUsage"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onInternetUsage"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onInternetUsage"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onLowBattery"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onLowBattery"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onMemoryUsage"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onMemoryUsage"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onNetwork"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onNetwork"
 
+#, fuzzy
 msgid "vso.cmd.tasks.new.options.onProcess"
-msgstr ""
+msgstr "vso.cmd.tasks.new.options.onProcess"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rm"
-msgstr ""
+msgstr "vso.cmd.tasks.rm"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rm.error.cannotDelete"
-msgstr ""
+msgstr "vso.cmd.tasks.rm.error.cannotDelete"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rm.error.noName"
-msgstr ""
+msgstr "vso.cmd.tasks.rm.error.noName"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rm.error.notFound"
-msgstr ""
+msgstr "vso.cmd.tasks.rm.error.notFound"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rm.info.askConfirmation"
-msgstr ""
+msgstr "vso.cmd.tasks.rm.info.askConfirmation"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rm.info.taskDeleted"
-msgstr ""
+msgstr "vso.cmd.tasks.rm.info.taskDeleted"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rm.options.force"
-msgstr ""
+msgstr "vso.cmd.tasks.rm.options.force"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rm.options.name"
-msgstr ""
+msgstr "vso.cmd.tasks.rm.options.name"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rotate"
-msgstr ""
+msgstr "vso.cmd.tasks.rotate"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rotate.options.privateEvent"
-msgstr ""
+msgstr "vso.cmd.tasks.rotate.options.privateEvent"
 
+#, fuzzy
 msgid "vso.cmd.tasks.rotate.options.silent"
-msgstr ""
+msgstr "vso.cmd.tasks.rotate.options.silent"
 
+#, fuzzy
 msgid "vso.cmd.waydroid"
-msgstr ""
+msgstr "vso.cmd.waydroid"
 
+#, fuzzy
 msgid "vso.arg.package"
-msgstr ""
+msgstr "vso.arg.package"
 
+#, fuzzy
 msgid "vso.arg.command"
-msgstr ""
+msgstr "vso.arg.command"
 
+#, fuzzy
 msgid "vso.arg.key"
-msgstr ""
+msgstr "vso.arg.key"
 
+#, fuzzy
 msgid "vso.arg.value"
-msgstr ""
+msgstr "vso.arg.value"
