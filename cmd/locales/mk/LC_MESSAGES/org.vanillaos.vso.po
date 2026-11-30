@@ -1,0 +1,461 @@
+# stojkovskistefan <stefanstojkovski@gmail.com>, 2026.
+# Prefill add-on <noreply-addon-prefill@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Vanilla System Operator\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-05-18 12:00+0000\n"
+"PO-Revision-Date: 2026-11-30 18:51+0000\n"
+"Last-Translator: stojkovskistefan <stefanstojkovski@gmail.com>\n"
+"Language-Team: Macedonian <https://hosted.weblate.org/projects/vanilla-os/"
+"vanilla-system-operator/mk/>\n"
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
+
+msgid "vso.description"
+msgstr "vso.description"
+
+msgid "vso.errors.unknownCommand"
+msgstr "vso.errors.unknownCommand"
+
+msgid "vso.errors.invalidInput"
+msgstr "vso.errors.invalidInput"
+
+msgid "vso.errors.invalidChoice"
+msgstr "vso.errors.invalidChoice"
+
+msgid "vso.info.aborting"
+msgstr "vso.info.aborting"
+
+msgid "vso.msg.help"
+msgstr "vso.msg.help"
+
+msgid "vso.msg.version"
+msgstr "vso.msg.version"
+
+msgid "vso.msg.usage"
+msgstr "vso.msg.usage"
+
+msgid "vso.msg.aliases"
+msgstr "vso.msg.aliases"
+
+msgid "vso.msg.examples"
+msgstr "vso.msg.examples"
+
+msgid "vso.msg.availableCommands"
+msgstr "vso.msg.availableCommands"
+
+msgid "vso.msg.additionalCommands"
+msgstr "vso.msg.additionalCommands"
+
+msgid "vso.msg.flags"
+msgstr "vso.msg.flags"
+
+msgid "vso.msg.globalFlags"
+msgstr "vso.msg.globalFlags"
+
+msgid "vso.msg.additionalHelpTopics"
+msgstr "vso.msg.additionalHelpTopics"
+
+msgid "vso.msg.moreInfo"
+msgstr "vso.msg.moreInfo"
+
+msgid "vso.terminal.yes"
+msgstr "vso.terminal.yes"
+
+msgid "vso.terminal.no"
+msgstr "vso.terminal.no"
+
+msgid "vso.cmd.config"
+msgstr "vso.cmd.config"
+
+msgid "vso.cmd.config.get"
+msgstr "vso.cmd.config.get"
+
+msgid "vso.cmd.config.get.error.noKey"
+msgstr "vso.cmd.config.get.error.noKey"
+
+msgid "vso.cmd.config.get.error.noValue"
+msgstr "vso.cmd.config.get.error.noValue"
+
+msgid "vso.cmd.config.get.options.key"
+msgstr "vso.cmd.config.get.options.key"
+
+msgid "vso.cmd.config.set"
+msgstr "vso.cmd.config.set"
+
+msgid "vso.cmd.config.set.error.noKey"
+msgstr "vso.cmd.config.set.error.noKey"
+
+msgid "vso.cmd.config.set.error.noValue"
+msgstr "vso.cmd.config.set.error.noValue"
+
+msgid "vso.cmd.config.set.error.failed"
+msgstr "vso.cmd.config.set.error.failed"
+
+msgid "vso.cmd.config.set.options.key"
+msgstr "vso.cmd.config.set.options.key"
+
+msgid "vso.cmd.config.set.options.value"
+msgstr "vso.cmd.config.set.options.value"
+
+msgid "vso.cmd.config.set.success"
+msgstr "vso.cmd.config.set.success"
+
+msgid "vso.cmd.config.show"
+msgstr "vso.cmd.config.show"
+
+msgid "vso.cmd.native"
+msgstr "vso.cmd.native"
+
+msgid "vso.cmd.native.error.notInitialized"
+msgstr "vso.cmd.native.error.notInitialized"
+
+msgid "vso.cmd.native.error.alreadyInitialized"
+msgstr "vso.cmd.native.error.alreadyInitialized"
+
+msgid "vso.cmd.native.error.noAppNameOrBin"
+msgstr "vso.cmd.native.error.noAppNameOrBin"
+
+msgid "vso.cmd.native.error.sameAppOrBin"
+msgstr "vso.cmd.native.error.sameAppOrBin"
+
+msgid "vso.cmd.native.error.exportingApp"
+msgstr "vso.cmd.native.error.exportingApp"
+
+msgid "vso.cmd.native.error.exportingBin"
+msgstr "vso.cmd.native.error.exportingBin"
+
+msgid "vso.cmd.native.error.unexportingApp"
+msgstr "vso.cmd.native.error.unexportingApp"
+
+msgid "vso.cmd.native.error.unexportingBin"
+msgstr "vso.cmd.native.error.unexportingBin"
+
+msgid "vso.cmd.native.error.unknownCommand"
+msgstr "vso.cmd.native.error.unknownCommand"
+
+msgid "vso.cmd.native.error.shellReset"
+msgstr "vso.cmd.native.error.shellReset"
+
+msgid "vso.cmd.native.info.deleting"
+msgstr "vso.cmd.native.info.deleting"
+
+msgid "vso.cmd.native.info.initializing"
+msgstr "vso.cmd.native.info.initializing"
+
+msgid "vso.cmd.native.info.initialized"
+msgstr "vso.cmd.native.info.initialized"
+
+msgid "vso.cmd.native.info.exported"
+msgstr "vso.cmd.native.info.exported"
+
+msgid "vso.cmd.native.info.unexported"
+msgstr "vso.cmd.native.info.unexported"
+
+msgid "vso.cmd.native.info.exportedApps"
+msgstr "vso.cmd.native.info.exportedApps"
+
+msgid "vso.cmd.native.info.unexportedApps"
+msgstr "vso.cmd.native.info.unexportedApps"
+
+msgid "vso.cmd.native.info.shellInit"
+msgstr "vso.cmd.native.info.shellInit"
+
+msgid "vso.cmd.native.info.fallbackShell"
+msgstr "vso.cmd.native.info.fallbackShell"
+
+msgid "vso.cmd.native.export"
+msgstr "vso.cmd.native.export"
+
+msgid "vso.cmd.native.export.options.app"
+msgstr "vso.cmd.native.export.options.app"
+
+msgid "vso.cmd.native.export.options.bin"
+msgstr "vso.cmd.native.export.options.bin"
+
+msgid "vso.cmd.native.export.options.binOutput"
+msgstr "vso.cmd.native.export.options.binOutput"
+
+msgid "vso.cmd.native.unexport"
+msgstr "vso.cmd.native.unexport"
+
+msgid "vso.cmd.native.unexport.options.app"
+msgstr "vso.cmd.native.unexport.options.app"
+
+msgid "vso.cmd.native.unexport.options.bin"
+msgstr "vso.cmd.native.unexport.options.bin"
+
+msgid "vso.cmd.native.unexport.options.binOutput"
+msgstr "vso.cmd.native.unexport.options.binOutput"
+
+msgid "vso.cmd.native.init"
+msgstr "vso.cmd.native.init"
+
+msgid "vso.cmd.native.init.options.force"
+msgstr "vso.cmd.native.init.options.force"
+
+msgid "vso.cmd.native.install"
+msgstr "vso.cmd.native.install"
+
+msgid "vso.cmd.native.remove"
+msgstr "vso.cmd.native.remove"
+
+msgid "vso.cmd.native.run"
+msgstr "vso.cmd.native.run"
+
+msgid "vso.cmd.native.run.options.noReset"
+msgstr "vso.cmd.native.run.options.noReset"
+
+msgid "vso.cmd.native.search"
+msgstr "vso.cmd.native.search"
+
+msgid "vso.cmd.native.shell"
+msgstr "vso.cmd.native.shell"
+
+msgid "vso.cmd.native.sideload"
+msgstr "vso.cmd.native.sideload"
+
+msgid "vso.cmd.native.update"
+msgstr "vso.cmd.native.update"
+
+msgid "vso.cmd.native.upgrade"
+msgstr "vso.cmd.native.upgrade"
+
+msgid "vso.cmd.sysUpgrade"
+msgstr "vso.cmd.sysUpgrade"
+
+msgid "vso.cmd.sysUpgrade.check"
+msgstr "vso.cmd.sysUpgrade.check"
+
+msgid "vso.cmd.sysUpgrade.check.asExitCode"
+msgstr "vso.cmd.sysUpgrade.check.asExitCode"
+
+msgid "vso.cmd.sysUpgrade.check.error.asExitCodeAndJson"
+msgstr "vso.cmd.sysUpgrade.check.error.asExitCodeAndJson"
+
+msgid "vso.cmd.sysUpgrade.check.info.checking"
+msgstr "vso.cmd.sysUpgrade.check.info.checking"
+
+msgid "vso.cmd.sysUpgrade.check.json"
+msgstr "vso.cmd.sysUpgrade.check.json"
+
+msgid "vso.cmd.sysUpgrade.upgrade"
+msgstr "vso.cmd.sysUpgrade.upgrade"
+
+msgid "vso.cmd.sysUpgrade.error.updating"
+msgstr "vso.cmd.sysUpgrade.error.updating"
+
+msgid "vso.cmd.sysUpgrade.error.onHasUpdate"
+msgstr "vso.cmd.sysUpgrade.error.onHasUpdate"
+
+msgid "vso.cmd.sysUpgrade.schedule.daily"
+msgstr "vso.cmd.sysUpgrade.schedule.daily"
+
+msgid "vso.cmd.sysUpgrade.schedule.weekly"
+msgstr "vso.cmd.sysUpgrade.schedule.weekly"
+
+msgid "vso.cmd.sysUpgrade.schedule.monthly"
+msgstr "vso.cmd.sysUpgrade.schedule.monthly"
+
+msgid "vso.cmd.sysUpgrade.info.updating"
+msgstr "vso.cmd.sysUpgrade.info.updating"
+
+msgid "vso.cmd.sysUpgrade.info.willUpdateLater"
+msgstr "vso.cmd.sysUpgrade.info.willUpdateLater"
+
+msgid "vso.cmd.sysUpgrade.info.willNeverUpdate"
+msgstr "vso.cmd.sysUpgrade.info.willNeverUpdate"
+
+msgid "vso.cmd.sysUpgrade.info.noUpdates"
+msgstr "vso.cmd.sysUpgrade.info.noUpdates"
+
+msgid "vso.cmd.sysUpgrade.now"
+msgstr "vso.cmd.sysUpgrade.now"
+
+msgid "vso.cmd.tasks"
+msgstr "vso.cmd.tasks"
+
+msgid "vso.cmd.tasks.stacks.new.error.emptyCommand"
+msgstr "vso.cmd.tasks.stacks.new.error.emptyCommand"
+
+msgid "vso.cmd.tasks.stacks.new.error.emptyDescription"
+msgstr "vso.cmd.tasks.stacks.new.error.emptyDescription"
+
+msgid "vso.cmd.tasks.stacks.new.error.emptyName"
+msgstr "vso.cmd.tasks.stacks.new.error.emptyName"
+
+msgid "vso.cmd.tasks.stacks.new.error.noCommand"
+msgstr "vso.cmd.tasks.stacks.new.error.noCommand"
+
+msgid "vso.cmd.tasks.stacks.new.error.noDescription"
+msgstr "vso.cmd.tasks.stacks.new.error.noDescription"
+
+msgid "vso.cmd.tasks.stacks.new.error.noName"
+msgstr "vso.cmd.tasks.stacks.new.error.noName"
+
+msgid "vso.cmd.tasks.stacks.new.info.askCommand"
+msgstr "vso.cmd.tasks.stacks.new.info.askCommand"
+
+msgid "vso.cmd.tasks.stacks.new.info.askDescription"
+msgstr "vso.cmd.tasks.stacks.new.info.askDescription"
+
+msgid "vso.cmd.tasks.stacks.new.info.askName"
+msgstr "vso.cmd.tasks.stacks.new.info.askName"
+
+msgid "vso.cmd.tasks.stacks.new.info.taskCreated"
+msgstr "vso.cmd.tasks.stacks.new.info.taskCreated"
+
+msgid "vso.cmd.tasks.list"
+msgstr "vso.cmd.tasks.list"
+
+msgid "vso.cmd.tasks.list.noTasks"
+msgstr "vso.cmd.tasks.list.noTasks"
+
+msgid "vso.cmd.tasks.list.info.foundTasks"
+msgstr "vso.cmd.tasks.list.info.foundTasks"
+
+msgid "vso.cmd.tasks.labels.name"
+msgstr "vso.cmd.tasks.labels.name"
+
+msgid "vso.cmd.tasks.labels.relations"
+msgstr "vso.cmd.tasks.labels.relations"
+
+msgid "vso.cmd.tasks.labels.dependencies"
+msgstr "vso.cmd.tasks.labels.dependencies"
+
+msgid "vso.cmd.tasks.labels.description"
+msgstr "vso.cmd.tasks.labels.description"
+
+msgid "vso.cmd.tasks.labels.lastExecution"
+msgstr "vso.cmd.tasks.labels.lastExecution"
+
+msgid "vso.cmd.tasks.list.options.json"
+msgstr "vso.cmd.tasks.list.options.json"
+
+msgid "vso.cmd.tasks.new"
+msgstr "vso.cmd.tasks.new"
+
+msgid "vso.cmd.tasks.new.options.assumeYes"
+msgstr "vso.cmd.tasks.new.options.assumeYes"
+
+msgid "vso.cmd.tasks.new.options.at"
+msgstr "vso.cmd.tasks.new.options.at"
+
+msgid "vso.cmd.tasks.new.options.command"
+msgstr "vso.cmd.tasks.new.options.command"
+
+msgid "vso.cmd.tasks.new.options.description"
+msgstr "vso.cmd.tasks.new.options.description"
+
+msgid "vso.cmd.tasks.new.options.every"
+msgstr "vso.cmd.tasks.new.options.every"
+
+msgid "vso.cmd.tasks.new.options.name"
+msgstr "vso.cmd.tasks.new.options.name"
+
+msgid "vso.cmd.tasks.new.options.needConfirm"
+msgstr "vso.cmd.tasks.new.options.needConfirm"
+
+msgid "vso.cmd.tasks.new.options.onBattery"
+msgstr "vso.cmd.tasks.new.options.onBattery"
+
+msgid "vso.cmd.tasks.new.options.onCharge"
+msgstr "vso.cmd.tasks.new.options.onCharge"
+
+msgid "vso.cmd.tasks.new.options.onConditionCommand"
+msgstr "vso.cmd.tasks.new.options.onConditionCommand"
+
+msgid "vso.cmd.tasks.new.options.onCpuTemp"
+msgstr "vso.cmd.tasks.new.options.onCpuTemp"
+
+msgid "vso.cmd.tasks.new.options.onCpuUsage"
+msgstr "vso.cmd.tasks.new.options.onCpuUsage"
+
+msgid "vso.cmd.tasks.new.options.onDeviceConnect"
+msgstr "vso.cmd.tasks.new.options.onDeviceConnect"
+
+msgid "vso.cmd.tasks.new.options.onDeviceDisconnect"
+msgstr "vso.cmd.tasks.new.options.onDeviceDisconnect"
+
+msgid "vso.cmd.tasks.new.options.onDisconnect"
+msgstr "vso.cmd.tasks.new.options.onDisconnect"
+
+msgid "vso.cmd.tasks.new.options.onFullBattery"
+msgstr "vso.cmd.tasks.new.options.onFullBattery"
+
+msgid "vso.cmd.tasks.new.options.onHighCpuUsage"
+msgstr "vso.cmd.tasks.new.options.onHighCpuUsage"
+
+msgid "vso.cmd.tasks.new.options.onHighInternetUsage"
+msgstr "vso.cmd.tasks.new.options.onHighInternetUsage"
+
+msgid "vso.cmd.tasks.new.options.onHighMemoryUsage"
+msgstr "vso.cmd.tasks.new.options.onHighMemoryUsage"
+
+msgid "vso.cmd.tasks.new.options.onInternetUsage"
+msgstr "vso.cmd.tasks.new.options.onInternetUsage"
+
+msgid "vso.cmd.tasks.new.options.onLowBattery"
+msgstr "vso.cmd.tasks.new.options.onLowBattery"
+
+msgid "vso.cmd.tasks.new.options.onMemoryUsage"
+msgstr "vso.cmd.tasks.new.options.onMemoryUsage"
+
+msgid "vso.cmd.tasks.new.options.onNetwork"
+msgstr "vso.cmd.tasks.new.options.onNetwork"
+
+msgid "vso.cmd.tasks.new.options.onProcess"
+msgstr "vso.cmd.tasks.new.options.onProcess"
+
+msgid "vso.cmd.tasks.rm"
+msgstr "vso.cmd.tasks.rm"
+
+msgid "vso.cmd.tasks.rm.error.cannotDelete"
+msgstr "vso.cmd.tasks.rm.error.cannotDelete"
+
+msgid "vso.cmd.tasks.rm.error.noName"
+msgstr "vso.cmd.tasks.rm.error.noName"
+
+msgid "vso.cmd.tasks.rm.error.notFound"
+msgstr "vso.cmd.tasks.rm.error.notFound"
+
+msgid "vso.cmd.tasks.rm.info.askConfirmation"
+msgstr "vso.cmd.tasks.rm.info.askConfirmation"
+
+msgid "vso.cmd.tasks.rm.info.taskDeleted"
+msgstr "vso.cmd.tasks.rm.info.taskDeleted"
+
+msgid "vso.cmd.tasks.rm.options.force"
+msgstr "vso.cmd.tasks.rm.options.force"
+
+msgid "vso.cmd.tasks.rm.options.name"
+msgstr "vso.cmd.tasks.rm.options.name"
+
+msgid "vso.cmd.tasks.rotate"
+msgstr "vso.cmd.tasks.rotate"
+
+msgid "vso.cmd.tasks.rotate.options.privateEvent"
+msgstr "vso.cmd.tasks.rotate.options.privateEvent"
+
+msgid "vso.cmd.tasks.rotate.options.silent"
+msgstr "vso.cmd.tasks.rotate.options.silent"
+
+msgid "vso.cmd.waydroid"
+msgstr "vso.cmd.waydroid"
+
+msgid "vso.arg.package"
+msgstr "vso.arg.package"
+
+msgid "vso.arg.command"
+msgstr "vso.arg.command"
+
+msgid "vso.arg.key"
+msgstr "vso.arg.key"
+
+msgid "vso.arg.value"
+msgstr "vso.arg.value"
