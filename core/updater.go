@@ -89,7 +89,7 @@ func runABRootCheck(asJson, showStdout bool) (bool, map[string]any, error) {
 	var out []byte
 	var err error
 	if asJson {
-		update_cmd.Env = append(update_cmd.Environ(), "ABROOT_JSON_OUTPUT=1")
+		update_cmd.Args = append(update_cmd.Args, "--json")
 	}
 
 	if showStdout {
